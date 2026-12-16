@@ -1,0 +1,912 @@
+[
+    {
+        "id": "001",
+        "category": "Терминология",
+        "title": "Пелотон",
+        "text": "Пелотон — основная группа гонщиков в шоссейной велогонке. Движение в группе позволяет экономить энергию за счёт снижения сопротивления воздуха.",
+        "keywords": [
+            "пелотон",
+            "группа",
+            "сопротивление воздуха",
+            "peloton"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "002",
+        "category": "Велогонки",
+        "title": "Гранд-туры",
+        "text": "Три мужских Гранд-тура: Tour de France, Giro d’Italia и La Vuelta. Обычно длятся около трёх недель.",
+        "keywords": [
+            "гранд-тур",
+            "многодневка",
+            "grand tour"
+        ],
+        "source": "https://www.uci.org/pressrelease/the-uci-bans-repeated-inhalation-of-carbon-monoxide-and-introduces-measures/vvSYoDzCDZBPjA1dXNoWq",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "003",
+        "category": "Велогонки",
+        "title": "Tour de France",
+        "text": "Тур де Франс впервые состоялся в 1903 году. Основная часть гонки проходит во Франции.",
+        "keywords": [
+            "тур де франс",
+            "tour de france",
+            "франция"
+        ],
+        "source": "https://academic.oup.com/edited-volume/63510/chapter-abstract/580713975",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "004",
+        "category": "Велогонки",
+        "title": "Giro d'Italia",
+        "text": "Джиро д’Италия — итальянский Гранд-тур, впервые проведённый в 1909 году.",
+        "keywords": [
+            "джиро",
+            "giro",
+            "италия"
+        ],
+        "source": "https://archivio.giroditalia.it/eng/editions/1909-1922/index.html",
+        "verified_at": ""
+    },
+    {
+        "id": "005",
+        "category": "Велогонки",
+        "title": "La Vuelta",
+        "text": "Вуэльта Испании — испанский Гранд-тур, впервые проведённый в 1935 году.",
+        "keywords": [
+            "вуэльта",
+            "vuelta",
+            "испания"
+        ],
+        "source": "https://www.lavuelta.es/en/news/2025/90-years-of-la-vuelta-an-opportunity-to-look-to-the-future/46231",
+        "verified_at": ""
+    },
+    {
+        "id": "006",
+        "category": "Велогонки",
+        "title": "Монументальные классики",
+        "text": "Пять монументов: Милан — Сан-Ремо, Тур Фландрии, Париж — Рубе, Льеж — Бастонь — Льеж и Ил Ломбардия.",
+        "keywords": [
+            "монументы",
+            "классики",
+            "monuments"
+        ],
+        "source": "https://www.uci.org/pressrelease/the-uci-bans-repeated-inhalation-of-carbon-monoxide-and-introduces-measures/vvSYoDzCDZBPjA1dXNoWq",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "007",
+        "category": "Велогонки",
+        "title": "Milano-Sanremo",
+        "text": "Милан — Сан-Ремо — итальянская однодневная гонка, один из пяти монументов.",
+        "keywords": [
+            "милан сан ремо",
+            "milano-sanremo",
+            "classicissima"
+        ],
+        "source": "https://www.uci.org/pressrelease/the-uci-bans-repeated-inhalation-of-carbon-monoxide-and-introduces-measures/vvSYoDzCDZBPjA1dXNoWq",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "008",
+        "category": "Велогонки",
+        "title": "Tour of Flanders",
+        "text": "Тур Фландрии, также Ronde van Vlaanderen, — бельгийский монумент.",
+        "keywords": [
+            "тур фландрии",
+            "ronde van vlaanderen",
+            "tour of flanders"
+        ],
+        "source": "https://www.uci.org/pressrelease/the-uci-bans-repeated-inhalation-of-carbon-monoxide-and-introduces-measures/vvSYoDzCDZBPjA1dXNoWq",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "009",
+        "category": "Велогонки",
+        "title": "Paris-Roubaix",
+        "text": "Париж — Рубе — французская однодневная гонка из числа монументов.",
+        "keywords": [
+            "париж рубе",
+            "paris-roubaix",
+            "северный ад"
+        ],
+        "source": "https://www.uci.org/pressrelease/the-uci-bans-repeated-inhalation-of-carbon-monoxide-and-introduces-measures/vvSYoDzCDZBPjA1dXNoWq",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "010",
+        "category": "Велогонки",
+        "title": "Liège-Bastogne-Liège",
+        "text": "Льеж — Бастонь — Льеж — бельгийский монумент.",
+        "keywords": [
+            "льеж бастонь льеж",
+            "liège-bastogne-liège",
+            "liege"
+        ],
+        "source": "https://www.uci.org/pressrelease/the-uci-bans-repeated-inhalation-of-carbon-monoxide-and-introduces-measures/vvSYoDzCDZBPjA1dXNoWq",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "011",
+        "category": "Велогонки",
+        "title": "Il Lombardia",
+        "text": "Ил Ломбардия — итальянская однодневная гонка из числа пяти монументов.",
+        "keywords": [
+            "ломбардия",
+            "il lombardia",
+            "тур ломбардии"
+        ],
+        "source": "https://www.uci.org/pressrelease/the-uci-bans-repeated-inhalation-of-carbon-monoxide-and-introduces-measures/vvSYoDzCDZBPjA1dXNoWq",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "012",
+        "category": "Велогонщики",
+        "title": "Тадей Погачар",
+        "text": "Словенский гонщик, победитель Tour de France в 2020, 2021, 2024, 2025 и 2026 годах.",
+        "keywords": [
+            "погачар",
+            "pogačar",
+            "pogacar"
+        ],
+        "source": "https://www.lequipe.fr/Cyclisme-sur-route/tour-de-france/page-palmares-individuel/par-victoires",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "013",
+        "category": "Велогонщики",
+        "title": "Йонас Вингегор",
+        "text": "Датский гонщик, победитель Tour de France в 2022 и 2023 годах.",
+        "keywords": [
+            "вингегор",
+            "вингегаард",
+            "vingegaard"
+        ],
+        "source": "https://www.lequipe.fr/Cyclisme-sur-route/tour-de-france/page-palmares-individuel/par-victoires",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "014",
+        "category": "Велогонщики",
+        "title": "Ремко Эвенепул",
+        "text": "На Олимпиаде 2024 года выиграл индивидуальную гонку на время и групповую шоссейную гонку.",
+        "keywords": [
+            "эвенепул",
+            "ремко",
+            "evenepoel"
+        ],
+        "source": "https://www.uci.org/article/olympic-games-paris-2024-evenepoels-extraordinary-double-triumph/7bTX17xnKnj82dlu6ie2lg",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "015",
+        "category": "Велогонщики",
+        "title": "Матье ван дер Пул",
+        "text": "Нидерландский гонщик, чемпион мира 2023 года в групповой шоссейной гонке в Глазго.",
+        "keywords": [
+            "ван дер пул",
+            "вандерпул",
+            "mathieu van der poel"
+        ],
+        "source": "https://www.uci.org/article/uci-cycling-world-championships-van-der-poel-rules-on-glasgows-roads/2rIHh10DX1oJfnEJHJvgN0",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "016",
+        "category": "Велогонщики",
+        "title": "Ваут ван Арт",
+        "text": "Бельгийский гонщик, победитель Милан — Сан-Ремо 2020 года.",
+        "keywords": [
+            "ван арт",
+            "ванаарт",
+            "wout van aert"
+        ],
+        "source": "https://www.milanosanremo.it/en/roll-of-honour-milano-sanremo/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "017",
+        "category": "Велогонщики",
+        "title": "Примож Роглич",
+        "text": "Словенский гонщик, выигравший Вуэльту в 2019, 2020, 2021 и 2024 годах.",
+        "keywords": [
+            "роглич",
+            "roglic",
+            "roglič"
+        ],
+        "source": "https://www.lavuelta.es/en/news/2024/king-kung-and-roglic-rule-in-madrid/46097",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "018",
+        "category": "Велогонщики",
+        "title": "Марк Кавендиш",
+        "text": "Британский спринтер, одержавший 35-ю победу на этапе Tour de France в 2024 году.",
+        "keywords": [
+            "кавендиш",
+            "кэвендиш",
+            "cavendish"
+        ],
+        "source": "https://www.letour.fr/en/news/2024/cavendish-breaks-win-record-in-saint-vulbas/1318776",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "019",
+        "category": "Велогонщики",
+        "title": "Эдди Меркс",
+        "text": "Бельгийский гонщик, выигравший Tour de France в 1969, 1970, 1971, 1972 и 1974 годах.",
+        "keywords": [
+            "меркс",
+            "merckx"
+        ],
+        "source": "https://www.lequipe.fr/Cyclisme-sur-route/tour-de-france/page-palmares-individuel/par-victoires",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "020",
+        "category": "Велогонщики",
+        "title": "Бернар Ино",
+        "text": "Французский гонщик, выигравший Tour de France в 1978, 1979, 1981, 1982 и 1985 годах.",
+        "keywords": [
+            "ино",
+            "hinault"
+        ],
+        "source": "https://www.lequipe.fr/Cyclisme-sur-route/tour-de-france/page-palmares-individuel/par-victoires",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "021",
+        "category": "Велогонщики",
+        "title": "Мигель Индурайн",
+        "text": "Испанский гонщик, выигравший Tour de France пять раз подряд с 1991 по 1995 год.",
+        "keywords": [
+            "индурайн",
+            "indurain",
+            "induráin"
+        ],
+        "source": "https://www.lequipe.fr/Cyclisme-sur-route/tour-de-france/page-palmares-individuel/par-victoires",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "022",
+        "category": "Правила",
+        "title": "Лимит времени",
+        "text": "На этапе многодневки устанавливают предельное время финиша. Условия и исключения определяются регламентом гонки.",
+        "keywords": [
+            "лимит времени",
+            "time limit",
+            "отсечка"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "023",
+        "category": "Правила",
+        "title": "Генеральная классификация",
+        "text": "В многодневной гонке общий зачёт определяется суммарным временем с учётом предусмотренных регламентом поправок.",
+        "keywords": [
+            "генеральная классификация",
+            "gc",
+            "общий зачёт"
+        ],
+        "source": "https://www.lavuelta.es/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "024",
+        "category": "Правила",
+        "title": "Очковая классификация",
+        "text": "На Tour de France очки начисляются за финиши этапов и промежуточные спринты обычных этапов.",
+        "keywords": [
+            "очки",
+            "points classification",
+            "зачёт"
+        ],
+        "source": "https://www.letour.fr/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "025",
+        "category": "Правила",
+        "title": "Горная классификация",
+        "text": "На Tour de France очки горного зачёта начисляются на обозначенных подъёмах и горных финишах.",
+        "keywords": [
+            "горный зачёт",
+            "kom",
+            "горные очки"
+        ],
+        "source": "https://www.letour.fr/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "026",
+        "category": "Правила",
+        "title": "Бонификация",
+        "text": "На отдельных этапах предусмотрены бонусные секунды, уменьшающие время в общем зачёте.",
+        "keywords": [
+            "бонификация",
+            "time bonus",
+            "бонусные секунды"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "027",
+        "category": "Правила",
+        "title": "Индивидуальная гонка на время",
+        "text": "В индивидуальной разделке участники стартуют отдельно и соревнуются по времени прохождения дистанции.",
+        "keywords": [
+            "разделка",
+            "itt",
+            "time trial"
+        ],
+        "source": "https://www.uci.org/article/about-road-cycling/3R0Ls046rySKwc4fjq5yVc",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "028",
+        "category": "Правила",
+        "title": "Групповая гонка",
+        "text": "Участники групповой гонки стартуют совместно; порядок на финише определяет результат однодневной гонки.",
+        "keywords": [
+            "массовый старт",
+            "road race",
+            "групповая гонка"
+        ],
+        "source": "https://www.uci.org/article/about-road-cycling/3R0Ls046rySKwc4fjq5yVc",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "029",
+        "category": "Правила",
+        "title": "Жёлтые карточки UCI",
+        "text": "С 2025 года UCI ввёл систему жёлтых карточек для ряда профессиональных шоссейных соревнований.",
+        "keywords": [
+            "жёлтая карточка",
+            "yellow card",
+            "санкции"
+        ],
+        "source": "https://www.uci.org/discipline/road/6TBjsDD8902tud440iv1Cu?tab=yellowcards",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "030",
+        "category": "Правила",
+        "title": "Регламент UCI",
+        "text": "Правила шоссейных гонок содержатся в части II регламента UCI. При проверке конкретной нормы следует учитывать дату её вступления в силу.",
+        "keywords": [
+            "uci",
+            "регламент",
+            "правила"
+        ],
+        "source": "https://www.uci.org/regulations/3MyLDDrwJCJJ0BGGOFzOat",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "031",
+        "category": "Правила",
+        "title": "Молодёжная классификация",
+        "text": "На Tour de France существует отдельный зачёт молодых гонщиков; возрастные условия определяет регламент соответствующего выпуска.",
+        "keywords": [
+            "молодёжный зачёт",
+            "young rider",
+            "возраст"
+        ],
+        "source": "https://www.letour.fr/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "032",
+        "category": "Команды и роли",
+        "title": "Грегари",
+        "text": "Гонщик, помогающий товарищам по команде: защищает от ветра, доставляет питание и участвует в погоне.",
+        "keywords": [
+            "грегари",
+            "доместик",
+            "domestique"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "033",
+        "category": "Команды и роли",
+        "title": "Лидер команды",
+        "text": "Гонщик, ради спортивной цели которого команда организует поддержку.",
+        "keywords": [
+            "лидер команды",
+            "team leader",
+            "капитан"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "034",
+        "category": "Команды и роли",
+        "title": "Дорожный капитан",
+        "text": "Опытный гонщик, координирующий действия команды на дистанции. Может не быть её главным претендентом на победу.",
+        "keywords": [
+            "дорожный капитан",
+            "road captain",
+            "team captain"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "035",
+        "category": "Команды и роли",
+        "title": "Спортивный директор",
+        "text": "Специалист, отвечающий за спортивную организацию команды и тактические решения во время гонки.",
+        "keywords": [
+            "спортивный директор",
+            "directeur sportif",
+            "ds"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "036",
+        "category": "Команды и роли",
+        "title": "Разгоняющий",
+        "text": "Гонщик, помогающий спринтеру занять позицию перед финишным ускорением.",
+        "keywords": [
+            "разгоняющий",
+            "lead-out man",
+            "лидаут"
+        ],
+        "source": "https://www.cyclingnews.com/features/morkov-and-sabatini-the-art-of-the-lead-out/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "037",
+        "category": "Команды и роли",
+        "title": "Рулер",
+        "text": "Гонщик, способный долго поддерживать устойчивый высокий темп.",
+        "keywords": [
+            "рулер",
+            "rouleur",
+            "темповик"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "038",
+        "category": "Команды и роли",
+        "title": "Горняк",
+        "text": "Гонщик, специализирующийся на преодолении подъёмов.",
+        "keywords": [
+            "горняк",
+            "grimpeur",
+            "climber"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "039",
+        "category": "Команды и роли",
+        "title": "Барудёр",
+        "text": "Гонщик, склонный к длительным атакам и участию в отрывах.",
+        "keywords": [
+            "барудёр",
+            "baroudeur",
+            "атакующий"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "040",
+        "category": "Команды и роли",
+        "title": "UCI WorldTeam",
+        "text": "Категория профессиональных команд, участвующих в соревнованиях высшего уровня UCI.",
+        "keywords": [
+            "worldteam",
+            "ворлдтур",
+            "команда"
+        ],
+        "source": "https://www.uci.org/pressrelease/the-uci-bans-repeated-inhalation-of-carbon-monoxide-and-introduces-measures/vvSYoDzCDZBPjA1dXNoWq",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "041",
+        "category": "Команды и роли",
+        "title": "Team Visma | Lease a Bike",
+        "text": "В 2023 году команда выиграла все три мужских Гранд-тура: Джиро с Рогличем, Тур с Вингегором и Вуэльту с Куссом.",
+        "keywords": [
+            "visma",
+            "висма",
+            "jumbo visma",
+            "команда"
+        ],
+        "source": "https://www.lavuelta.es/en/team/TVL/team-detail",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "042",
+        "category": "Майки",
+        "title": "Жёлтая майка Tour de France",
+        "text": "Обозначает лидера общего зачёта Tour de France.",
+        "keywords": [
+            "жёлтая майка",
+            "maillot jaune",
+            "yellow jersey"
+        ],
+        "source": "https://www.letour.fr/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "043",
+        "category": "Майки",
+        "title": "Зелёная майка Tour de France",
+        "text": "Обозначает лидера очкового зачёта Tour de France.",
+        "keywords": [
+            "зелёная майка",
+            "green jersey",
+            "очки"
+        ],
+        "source": "https://www.letour.fr/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "044",
+        "category": "Майки",
+        "title": "Гороховая майка Tour de France",
+        "text": "Обозначает лидера горного зачёта Tour de France.",
+        "keywords": [
+            "гороховая майка",
+            "polka dot",
+            "горный зачёт"
+        ],
+        "source": "https://www.letour.fr/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "045",
+        "category": "Майки",
+        "title": "Белая майка Tour de France",
+        "text": "Обозначает лидера молодёжной классификации Tour de France.",
+        "keywords": [
+            "белая майка",
+            "white jersey",
+            "молодой гонщик"
+        ],
+        "source": "https://www.letour.fr/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "046",
+        "category": "Майки",
+        "title": "Розовая майка Giro d’Italia",
+        "text": "Maglia Rosa обозначает лидера общего зачёта Джиро. Используется с 1931 года.",
+        "keywords": [
+            "розовая майка",
+            "maglia rosa",
+            "джиро"
+        ],
+        "source": "https://www.giroditalia.it/en/symbols/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "047",
+        "category": "Майки",
+        "title": "Цикламеновая майка Giro d’Italia",
+        "text": "Maglia Ciclamino принадлежит лидеру очковой классификации Джиро.",
+        "keywords": [
+            "цикламеновая майка",
+            "maglia ciclamino",
+            "джиро"
+        ],
+        "source": "https://www.giroditalia.it/en/symbols/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "048",
+        "category": "Майки",
+        "title": "Синяя майка Giro d’Italia",
+        "text": "Maglia Azzurra принадлежит лидеру горного зачёта Джиро.",
+        "keywords": [
+            "синяя майка",
+            "голубая майка",
+            "maglia azzurra"
+        ],
+        "source": "https://www.giroditalia.it/en/symbols/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "049",
+        "category": "Майки",
+        "title": "Белая майка Giro d’Italia",
+        "text": "Maglia Bianca обозначает лучшего молодого гонщика в соответствующем зачёте Джиро.",
+        "keywords": [
+            "белая майка джиро",
+            "maglia bianca"
+        ],
+        "source": "https://www.giroditalia.it/en/symbols/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "050",
+        "category": "Майки",
+        "title": "Красная майка La Vuelta",
+        "text": "Красная майка Вуэльты обозначает лидера общего зачёта.",
+        "keywords": [
+            "красная майка",
+            "la roja",
+            "red jersey",
+            "вуэльта"
+        ],
+        "source": "https://www.lavuelta.es/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "051",
+        "category": "Майки",
+        "title": "Белая майка La Vuelta",
+        "text": "Белая майка Вуэльты обозначает лидера молодёжного зачёта.",
+        "keywords": [
+            "белая майка вуэльта",
+            "white jersey",
+            "vuelta"
+        ],
+        "source": "https://www.lavuelta.es/en/the-race/sporting-stakes",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "052",
+        "category": "Терминология",
+        "title": "Отрыв",
+        "text": "Гонщик или группа, отделившиеся от основной группы и получившие преимущество по времени.",
+        "keywords": [
+            "отрыв",
+            "breakaway",
+            "échappée"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "053",
+        "category": "Терминология",
+        "title": "Группетто",
+        "text": "Группа отставших на горном этапе гонщиков, которые стараются уложиться в лимит времени.",
+        "keywords": [
+            "группетто",
+            "gruppetto",
+            "автобус"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "054",
+        "category": "Терминология",
+        "title": "Флам руж",
+        "text": "Красный знак, обозначающий последний километр гонки или этапа.",
+        "keywords": [
+            "флам руж",
+            "flamme rouge",
+            "последний километр"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "055",
+        "category": "Терминология",
+        "title": "Лантерн руж",
+        "text": "Так называют последнего гонщика генеральной классификации.",
+        "keywords": [
+            "лантерн руж",
+            "lanterne rouge",
+            "последний"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "056",
+        "category": "Терминология",
+        "title": "Мюзет",
+        "text": "Небольшая сумка с питанием и напитками, передаваемая гонщику на дистанции.",
+        "keywords": [
+            "мюзет",
+            "musette",
+            "сумка"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "057",
+        "category": "Терминология",
+        "title": "Бидон",
+        "text": "Велосипедная бутылка для питья.",
+        "keywords": [
+            "бидон",
+            "bidon",
+            "бутылка"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "058",
+        "category": "Терминология",
+        "title": "Паркур",
+        "text": "Маршрут гонки или этапа.",
+        "keywords": [
+            "паркур",
+            "parcours",
+            "маршрут"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "059",
+        "category": "Терминология",
+        "title": "Аэродинамическая тень",
+        "text": "Зона за движущимся гонщиком, где следующему за ним велосипедисту легче преодолевать воздушное сопротивление.",
+        "keywords": [
+            "аэродинамическая тень",
+            "slipstream",
+            "драфтинг"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-de-france-glossary/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "060",
+        "category": "Терминология",
+        "title": "Эшелон",
+        "text": "Диагональное построение группы при боковом ветре.",
+        "keywords": [
+            "эшелон",
+            "echelon",
+            "боковой ветер"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "061",
+        "category": "Тактика",
+        "title": "Спринтерский поезд",
+        "text": "Команда последовательно разгоняет своего спринтера и помогает ему занять выгодную позицию к финишу.",
+        "keywords": [
+            "спринтерский поезд",
+            "lead-out",
+            "спринт"
+        ],
+        "source": "https://www.cyclingnews.com/features/morkov-and-sabatini-the-art-of-the-lead-out/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "062",
+        "category": "Тактика",
+        "title": "Выбор момента спринта",
+        "text": "При встречном ветре команда может стремиться не выводить спринтера вперёд слишком рано.",
+        "keywords": [
+            "момент спринта",
+            "встречный ветер",
+            "финиш"
+        ],
+        "source": "https://www.cyclingnews.com/features/morkov-and-sabatini-the-art-of-the-lead-out/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "063",
+        "category": "Тактика",
+        "title": "Погоня за отрывом",
+        "text": "Гонщики основной группы могут совместно поддерживать темп, чтобы сократить преимущество отрыва.",
+        "keywords": [
+            "погоня",
+            "chase",
+            "догнать отрыв"
+        ],
+        "source": "https://www.cyclingnews.com/pro-cycling/tactics-fuelling-and-aerodynamics-whats-the-science-behind-cyclings-long-range-attacks/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "064",
+        "category": "Тактика",
+        "title": "Дальняя атака",
+        "text": "Атака задолго до финиша требует распределения усилий с учётом рельефа и сопротивления воздуха.",
+        "keywords": [
+            "дальняя атака",
+            "long-range attack",
+            "соло"
+        ],
+        "source": "https://www.cyclingnews.com/pro-cycling/tactics-fuelling-and-aerodynamics-whats-the-science-behind-cyclings-long-range-attacks/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "065",
+        "category": "Тактика",
+        "title": "Атака на подъёме",
+        "text": "На подъёмах при меньших скоростях преимущество движения в группе от аэродинамики уменьшается. Это может помочь атакующему.",
+        "keywords": [
+            "атака в гору",
+            "climb",
+            "подъём"
+        ],
+        "source": "https://www.cyclingnews.com/pro-cycling/tactics-fuelling-and-aerodynamics-whats-the-science-behind-cyclings-long-range-attacks/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "066",
+        "category": "Тактика",
+        "title": "Сотрудничество в отрыве",
+        "text": "Участники отрыва могут совместно поддерживать скорость, чтобы сохранить преимущество перед пелотоном.",
+        "keywords": [
+            "работа в отрыве",
+            "cooperation",
+            "смены"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "067",
+        "category": "Тактика",
+        "title": "Защита лидера от ветра",
+        "text": "Помощники команды едут впереди лидера, позволяя ему тратить меньше энергии на сопротивление воздуха.",
+        "keywords": [
+            "защита лидера",
+            "drafting",
+            "экономия сил"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "068",
+        "category": "Тактика",
+        "title": "Возвращение в группу",
+        "text": "Товарищи по команде могут помочь отставшему лидеру вернуться в группу, задавая темп перед ним.",
+        "keywords": [
+            "возвращение в пелотон",
+            "pacing",
+            "отставание"
+        ],
+        "source": "https://www.cyclingnews.com/features/tour-lexicon/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "069",
+        "category": "Тактика",
+        "title": "Распределение работы при погоне",
+        "text": "При отсутствии бокового ветра преследователи могут выстроиться друг за другом, используя аэродинамическую тень.",
+        "keywords": [
+            "смены",
+            "paceline",
+            "преследование"
+        ],
+        "source": "https://www.cyclingnews.com/pro-cycling/tactics-fuelling-and-aerodynamics-whats-the-science-behind-cyclings-long-range-attacks/",
+        "verified_at": "2026-12-16"
+    },
+    {
+        "id": "070",
+        "category": "Тактика",
+        "title": "Борьба за позицию перед спринтом",
+        "text": "Разгоняющие могут использовать движение за соперниками, чтобы вывести своего спринтера на подходящую позицию.",
+        "keywords": [
+            "позиция",
+            "lead-out",
+            "колесо соперника"
+        ],
+        "source": "https://www.cyclingnews.com/features/morkov-and-sabatini-the-art-of-the-lead-out/",
+        "verified_at": "2026-12-16"
+    }
+]

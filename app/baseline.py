@@ -1,16 +1,41 @@
 import requests
+import os
+from dotenv import load_dotenv
 
-url = "http://localhost:11434/api/generate"
+load_dotenv()
 
-data = {
-    "model": "qwen3:1.7b",
-    "prompt": "Что такое пелотон в шоссейном велоспорте? Ответь кратко на русском языке.",
-    "stream": False
-}
+url = os.getenv("OLLAMA_BASE_URL") + "/api/generate"
+model = os.getenv("OLLAMA_MODEL")
+temperature = float(os.getenv("TEMPERATURE"))
 
-response = requests.post(url, json=data, timeout=120)
-response.raise_for_status()
+system_prompt = (
+    "Ты Cycling Expert — помощник по шоссейному велоспорту. "
+    "Отвечай кратко, точно и на русском языке. "
+    "Не выдумывай факты. "
+    "Если не знаешь ответа, сообщи об этом."
+)
 
-result = response.json()
 
-print(result["response"])
+def ask_model(question):
+    data = {
+        "model": model,
+        "system": system_prompt,
+        "prompt": question,
+        "stream": False,
+        "options": {
+            "temperature": temperature
+        }
+    }
+
+    response = requests.post(url, json=data, timeout=120)
+    response.raise_for_status()
+
+    result = response.json()
+
+    return result["response"]
+
+
+if __name__ == "__main__":
+    question = input("Задайте вопрос о велоспорте: ")
+    answer = ask_model(question)
+    print(answer)

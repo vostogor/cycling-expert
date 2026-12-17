@@ -1,5 +1,5 @@
-from baseline import ask_model
-from retriever import retrieve
+from app.baseline import ask_model
+from app.retriever import retrieve
 
 
 def ask_rag(question):

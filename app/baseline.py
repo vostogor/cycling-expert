@@ -4,9 +4,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-url = os.getenv("OLLAMA_BASE_URL") + "/api/generate"
-model = os.getenv("OLLAMA_MODEL")
-temperature = float(os.getenv("TEMPERATURE"))
+url = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434") + "/api/generate"
+model = os.getenv("OLLAMA_MODEL", "qwen3:1.7b")
+temperature = float(os.getenv("TEMPERATURE", "0.0"))
 
 system_prompt = (
     "Ты Cycling Expert — помощник по шоссейному велоспорту. "

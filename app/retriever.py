@@ -1,10 +1,13 @@
+from pathlib import Path
 import json
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 
 def load_knowledge_base():
-    with open("data/knowledge_base_v1.json", encoding="utf-8") as file:
+    path = Path(__file__).resolve().parent.parent / "data/knowledge_base_v1.json"
+
+    with open(path, encoding="utf-8") as file:
         data = json.load(file)
 
     return data

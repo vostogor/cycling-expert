@@ -1,0 +1,36 @@
+name: Cycling Expert CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install -r requirements-api.txt -r requirements-test.txt
+
+      - name: Run tests
+        run: python -m pytest tests/ -v
+
+      - name: Quality Gate
+        env:
+          QUALITY_THRESHOLD: "0.8"
+        run: python eval/calculate_metrics.py
+
+      - name: Release allowed
+        run: echo "Release allowed"

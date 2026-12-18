@@ -34,3 +34,20 @@ def test_empty_question():
     )
 
     assert response.status_code == 422
+
+
+def test_baseline_version(monkeypatch):
+    monkeypatch.setattr("app.main.model_version", "baseline")
+
+    monkeypatch.setattr(
+        "app.main.ask_model",
+        lambda question: "Тестовый ответ Baseline"
+    )
+
+    response = client.post(
+        "/ask",
+        json={"question": "Что такое пелотон?"}
+    )
+
+    assert response.status_code == 200
+    assert response.json()["version"] == "baseline"

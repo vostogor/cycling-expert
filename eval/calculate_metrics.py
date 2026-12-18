@@ -26,3 +26,4 @@ if rag_accuracy >= threshold:
     print("Quality Gate: PASS")
 else:
     print("Quality Gate: FAIL")
+    raise SystemExit(1)

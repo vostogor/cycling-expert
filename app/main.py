@@ -5,13 +5,14 @@ from fastapi import FastAPI
 from pydantic import BaseModel, Field
 from app.baseline import ask_model
 from app.rag import ask_rag
+from app.rag_v2 import ask_rag_v2
 
 app = FastAPI(title="Cycling Expert")
 
-model_version = os.getenv("CYCLING_VERSION", "rag")
+model_version = os.getenv("CYCLING_VERSION", "rag_v2")
 latency_threshold = float(os.getenv("LATENCY_THRESHOLD", "15"))
 
-if model_version not in ["baseline", "rag"]:
+if model_version not in ["baseline", "rag", "rag_v2"]:
     raise ValueError("Неизвестная версия модели")
 
 
@@ -32,9 +33,11 @@ def ask(request: Question):
     try:
         if model_version == "baseline":
             answer = ask_model(request.question)
-        else:
+        elif model_version == "rag":
             answer = ask_rag(request.question)
-
+        else:
+            answer = ask_rag_v2(request.question)
+            
         status = "success"
 
     finally:

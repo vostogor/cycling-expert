@@ -12,8 +12,10 @@ def test_health():
 
 
 def test_ask(monkeypatch):
+    monkeypatch.setattr("app.main.model_version", "rag_v2")
+
     monkeypatch.setattr(
-        "app.main.ask_rag",
+        "app.main.ask_rag_v2",
         lambda question: "Тестовый ответ"
     )
 
@@ -24,7 +26,7 @@ def test_ask(monkeypatch):
 
     assert response.status_code == 200
     assert response.json()["answer"] == "Тестовый ответ"
-    assert response.json()["version"] == "rag"
+    assert response.json()["version"] == "rag_v2"
 
 
 def test_empty_question():
@@ -51,3 +53,20 @@ def test_baseline_version(monkeypatch):
 
     assert response.status_code == 200
     assert response.json()["version"] == "baseline"
+
+def test_rag_v1_version(monkeypatch):
+    monkeypatch.setattr("app.main.model_version", "rag")
+
+    monkeypatch.setattr(
+        "app.main.ask_rag",
+        lambda question: "Тестовый ответ RAG v1"
+    )
+
+    response = client.post(
+        "/ask",
+        json={"question": "Что такое пелотон?"}
+    )
+
+    assert response.status_code == 200
+    assert response.json()["answer"] == "Тестовый ответ RAG v1"
+    assert response.json()["version"] == "rag"

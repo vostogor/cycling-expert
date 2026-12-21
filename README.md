@@ -17,7 +17,7 @@ Cycling Expert — локальный интеллектуальный помо�
 
 ## Веб-интерфейс Cycling Expert
 
-![Интерфейс Cycling Expert](artifacts/web_interface.png)
+![Интерфейс Cycling Expert](artifacts/web_final.png)
 
 Интерфейс успешно проверен после чистого клонирования репозитория. Подключена модель RAG v2. Все 11 автоматических тестов пройдены, Quality Gate — PASS (Accuracy 80%).
 

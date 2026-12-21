@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cycling Expert — ИИ-помощник по шоссейному велоспорту.">
+    <title>Cycling Expert</title>
+    <link rel="stylesheet" href="/cycling-assets/styles.css">
+    <script src="/cycling-assets/app.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a class="brand" href="/" aria-label="Cycling Expert — главная">
+                <span class="logo" aria-hidden="true">CE</span>
+                <span>Cycling Expert</span>
+            </a>
+            <div class="api-status" id="api-status" data-state="checking" role="status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="api-status-text">Проверка API…</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="hero">
+            <section class="question-card" aria-labelledby="main-title">
+                <h1 id="main-title">Твой ИИ-эксперт<br class="desktop-break"> по велоспорту</h1>
+                <p class="description">Узнай больше о шоссейных гонках, тактике, командах и правилах.</p>
+
+                <form id="question-form">
+                    <label for="question">Задай свой вопрос</label>
+                    <textarea
+                        id="question"
+                        name="question"
+                        rows="3"
+                        placeholder="Например, что такое пелотон?"
+                        required
+                    ></textarea>
+                    <button class="ask-button" id="ask-button" type="submit">
+                        <span id="button-text">Спросить эксперта</span>
+                        <span class="arrow" aria-hidden="true">↗</span>
+                    </button>
+                </form>
+
+                <p class="suggestions-title">Популярные вопросы</p>
+                <div class="suggestions">
+                    <button class="question-chip" type="button" data-question="Что такое пелотон?">
+                        <span aria-hidden="true">›</span> Что такое пелотон?
+                    </button>
+                    <button class="question-chip" type="button" data-question="Что означает жёлтая майка?">
+                        <span aria-hidden="true">›</span> Что означает жёлтая майка?
+                    </button>
+                    <button class="question-chip" type="button" data-question="Кто такой грегари?">
+                        <span aria-hidden="true">›</span> Кто такой грегари?
+                    </button>
+                </div>
+            </section>
+
+            <div class="photo">
+                <img
+                    src="/cycling-assets/cyclist.png"
+                    alt="Велогонщик в радужной майке на финише гонки"
+                    width="2048"
+                    height="1365"
+                >
+            </div>
+        </div>
+
+        <section class="answer-card" id="answer-card" aria-labelledby="answer-title" aria-busy="false">
+            <div class="answer-header">
+                <div class="answer-icon" aria-hidden="true">✦</div>
+                <div>
+                    <h2 id="answer-title">Ответ Cycling Expert</h2>
+                    <p class="answer-version" id="answer-version" hidden></p>
+                </div>
+            </div>
+            <p class="answer-text" id="answer-text" data-state="idle" role="status" aria-live="polite">
+                Ответ появится здесь после отправки вопроса.
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <span>Cycling Expert · Учебный проект</span>
+            <span>Qwen3:1.7b</span>
+        </div>
+    </footer>
+</body>
+</html>

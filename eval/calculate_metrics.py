@@ -6,7 +6,9 @@ load_dotenv()
 
 threshold = float(os.getenv("QUALITY_THRESHOLD", "0.8"))
 
-with open("artifacts/evaluation_scored_v1.json", encoding="utf-8") as file:
+version = os.getenv("EVAL_VERSION", "v2")
+
+with open(f"artifacts/evaluation_scored_{version}.json", encoding="utf-8") as file:
     results = json.load(file)
 
 total = len(results)

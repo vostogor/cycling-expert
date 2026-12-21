@@ -29,6 +29,7 @@ jobs:
 
       - name: Quality Gate
         env:
+          EVAL_VERSION: "v2"
           QUALITY_THRESHOLD: "0.8"
         run: python eval/calculate_metrics.py
 

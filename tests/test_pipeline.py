@@ -21,7 +21,8 @@ def test_retrieval():
 
 def test_quality_gate_fail(monkeypatch):
     monkeypatch.setenv("QUALITY_THRESHOLD", "0.8")
-
+    monkeypatch.setenv("EVAL_VERSION", "v1")
+    monkeypatch.setenv("QUALITY_THRESHOLD", "0.8")
     result = subprocess.run(
         [sys.executable, "eval/calculate_metrics.py"],
         capture_output=True,
@@ -34,7 +35,8 @@ def test_quality_gate_fail(monkeypatch):
 
 def test_quality_gate_pass(monkeypatch):
     monkeypatch.setenv("QUALITY_THRESHOLD", "0.7")
-
+    monkeypatch.setenv("EVAL_VERSION", "v2")
+    monkeypatch.setenv("QUALITY_THRESHOLD", "0.8")
     result = subprocess.run(
         [sys.executable, "eval/calculate_metrics.py"],
         capture_output=True,

@@ -15,19 +15,19 @@ with DAG(
 
     validate_data = BashOperator(
         task_id="validate_data",
-        bash_command=f'"{python}" pipeline/validate_data.py',
+        bash_command=f'EVAL_VERSION=v2 "{python}" pipeline/validate_data.py',
         cwd=project_dir
     )
 
     log_experiment = BashOperator(
         task_id="log_experiment",
-        bash_command=f'"{python}" eval/log_experiment.py',
+        bash_command=f'EVAL_VERSION=v2 "{python}" eval/log_experiment.py',
         cwd=project_dir
     )
 
     quality_gate = BashOperator(
         task_id="quality_gate",
-        bash_command=f'"{python}" eval/calculate_metrics.py',
+        bash_command=f'EVAL_VERSION=v2 QUALITY_THRESHOLD=0.8 "{python}" eval/calculate_metrics.py',
         cwd=project_dir
     )
 

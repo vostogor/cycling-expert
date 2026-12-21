@@ -1,4 +1,10 @@
 import json
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+version = os.getenv("EVAL_VERSION", "v2")
 
 with open("data/knowledge_base_v1.json", encoding="utf-8") as file:
     knowledge_base = json.load(file)
@@ -6,7 +12,7 @@ with open("data/knowledge_base_v1.json", encoding="utf-8") as file:
 with open("eval/questions_v1.json", encoding="utf-8") as file:
     questions = json.load(file)
 
-with open("artifacts/evaluation_scored_v1.json", encoding="utf-8") as file:
+with open(f"artifacts/evaluation_scored_{version}.json", encoding="utf-8") as file:
     results = json.load(file)
 
 if not knowledge_base:

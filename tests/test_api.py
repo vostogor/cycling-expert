@@ -27,6 +27,7 @@ def test_ask(monkeypatch):
     assert response.status_code == 200
     assert response.json()["answer"] == "Тестовый ответ"
     assert response.json()["version"] == "rag_v2"
+    assert response.json()["request_id"]
 
 
 def test_empty_question():
@@ -70,3 +71,22 @@ def test_rag_v1_version(monkeypatch):
     assert response.status_code == 200
     assert response.json()["answer"] == "Тестовый ответ RAG v1"
     assert response.json()["version"] == "rag"
+
+
+
+def test_version(monkeypatch):
+    monkeypatch.setattr("app.main.model_version", "rag_v2")
+
+    response = client.get("/version")
+
+    assert response.status_code == 200
+    assert response.json() == {"version": "rag_v2"}
+
+
+def test_long_question():
+    response = client.post(
+        "/ask",
+        json={"question": "а" * 2001}
+    )
+
+    assert response.status_code == 422
